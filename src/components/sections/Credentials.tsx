@@ -1,7 +1,6 @@
 import { motion } from "framer-motion";
 import { SectionWrapper } from "../../hoc";
 import { Header } from "../atoms/Header";
-import { config } from "../../constants/config";
 import { fadeIn } from "../../utils/motion";
 
 const certifications = [
